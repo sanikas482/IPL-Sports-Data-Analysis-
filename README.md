@@ -20,3 +20,11 @@ Pandas
 NumPy
 Matplotlib
 Seaborn
+# 📊 Sample Insights
+Top batsmen scored more than 5000 career runs.
+Certain teams maintained win percentages above 55%.
+Strike rates significantly vary among aggressive and anchor batsmen.
+# 📈 Future Improvements
+Predict match winners using Machine Learning.
+Build an interactive dashboard using Streamlit or Power BI.
+Add player performance prediction models.
